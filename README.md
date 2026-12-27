@@ -11,6 +11,7 @@ A lightweight, framework-free Retrieval-Augmented Generation (RAG) engine built 
 - **Evaluation Harness:** Built-in eval script checking retrieval accuracy and abstention.
 
 ## Quick Start
+```bash
 python -m venv .venv
 source .venv/Scripts/activate
 pip install -r requirements.txt
